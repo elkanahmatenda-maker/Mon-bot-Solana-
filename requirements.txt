@@ -28,7 +28,7 @@ jupiter-python-sdk==0.0.2.0
 moralis==0.1.48
 more-itertools==8.14.0
 numpy==2.1.2
-pandas==2.2.2
+
 pillow==10.4.0
 protobuf==4.25.4
 psycopg==3.1.20
